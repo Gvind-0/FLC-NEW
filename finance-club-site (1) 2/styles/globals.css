@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: nicer focus outlines for keyboard users */
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px rgb(23 23 23 / 0.3);
+}
